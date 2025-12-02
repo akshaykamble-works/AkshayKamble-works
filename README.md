@@ -29,6 +29,8 @@ I love building **scalable, maintainable automation frameworks**.
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![RestAssured](https://img.shields.io/badge/REST%20Assured-000000?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/Postman-F2662F?style=for-the-badge&logo=postman&logoColor=white)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
+![BDD](https://img.shields.io/badge/BDD-000000?style=for-the-badge)
 
 ### 💻 Programming
 ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -38,6 +40,14 @@ I love building **scalable, maintainable automation frameworks**.
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D33833?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
+![Kainos](https://img.shields.io/badge/Kainos-005EB8?style=for-the-badge)
+
+### 🏦 Domain Knowledge
+![Banking](https://img.shields.io/badge/Banking-003087?style=for-the-badge)
+![Financial Services](https://img.shields.io/badge/Financial%20Services-0A66C2?style=for-the-badge)
+![Retail](https://img.shields.io/badge/Retail-FF6F00?style=for-the-badge)
+![Insurance](https://img.shields.io/badge/Insurance-4A90E2?style=for-the-badge)
+![Cloud](https://img.shields.io/badge/Cloud-A020F0?style=for-the-badge)
 
 ---
 
@@ -79,17 +89,16 @@ I love building **scalable, maintainable automation frameworks**.
 
 ---
 
-# 📊 **GitHub Stats**
+## 📊 GitHub Stats
 
-<!-- GitHub Stats -->
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=akshaykamble-works&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshaykamble-works&layout=compact&theme=tokyonight" alt="Top languages" />
-</p>
+### 🔹 Activity Graph (New Working URL)
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=akshaykamble-works&theme=react-dark&hide_border=true&area=true)
+
 ---
 
+
 # 👀 **Visitor Counter**
-![Visitor Count](https://komarev.com/ghpvc/?username=Akshay&color=blue&style=for-the-badge)
+![Visitor Count](https://komarev.com/ghpvc/?username=akshaykamble-works&color=blue&style=for-the-badge)
 
 ---
 
